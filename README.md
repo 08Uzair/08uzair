@@ -34,13 +34,19 @@ Any API is an agent that hasn't shipped yet.
 
 Merged into the tools I build with.
 
-| | org | what merged |
-|:---:|---|---|
-| <img src="https://github.com/strapi.png" width="22" /> | **[@strapi](https://github.com/strapi/strapi)** | [scope content-api token revoke to content-api tokens](https://github.com/strapi/strapi/pull/28995) |
-| <img src="https://github.com/sanity-io.png" width="22" /> | **[@sanity-io](https://github.com/sanity-io)** | [render collapsible chevrons at readable size](https://github.com/sanity-io/sanity/pull/17264) |
-| <img src="https://github.com/idurar.png" width="22" /> | **[@idurar](https://github.com/idurar)** | [secure password reset tokens](https://github.com/idurar/idurar-erp-crm/pull/1551) |
+<p>
+<a href="https://github.com/strapi/strapi/pull/28995"><img src="https://img.shields.io/badge/%40strapi-0d1117?style=flat-square&logoSize=auto&logo=strapi&logoColor=8E75FF" alt="@strapi" height="28" /></a>
+<a href="https://github.com/sanity-io/sanity/pull/17264"><img src="https://img.shields.io/badge/%40sanity--io-0d1117?style=flat-square&logoSize=auto&logo=sanity&logoColor=F03E2F" alt="@sanity-io" height="28" /></a>
+<a href="https://github.com/idurar/idurar-erp-crm/pull/1551"><img src="https://img.shields.io/badge/%40idurar-0d1117?style=flat-square&logoSize=auto&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAACYklEQVR4nOyTTUhUURSAz333vKfOvGnGNHAca8TC1xghUpsiwWjRD7hQIuhnkYGLFkHgxj8wIcNdENSmZVCLNlFtpCy3BlEYiFoMLWwkRK1x3vh%2B7n03HLxk4qTVG2gx392cc%2B695xvOvItCiNEP3%2Fsezr5NmswDX0AFDtUFhy7UnDgYJi8nvp28Oc19ar1%2BUQVG%2Bg06Fb40u%2BDKop8IAVNfLILnxplXgPZyVkrhugMA80CRcaEoCoqCouAvBEhJOEBl5rdApWSkvz55t9GoLpU1XwX3OuPNRqCMsmfd9eVB6rOgq7Wqo6UikzEty6qJiMdd%2B5D6J2g9HBm%2BWJPJZHIZWJbdbJTduRKX%2B3mh0NAp47w0xsue9xjMznLuISIhRAjBOT92oGJh2X3zyZQHNwFl8BMC0NseVaky%2FCRluaIqgk%2B76xEcWlIaCqmQw3WZ6zoAcPty7XTKejGRlrc3QuDsuIzXGDof622PMcZm5pz7o%2FMdx3c1xEoUhSjK5vNcyrAjfZPTKUsW8guaE3pPW%2FXppkg6nebcU1VV14Ny83d8nFs5c2smtehmHS%2Bv4KihvxowBHcdx0WkiKhpmjy2BZxzSqkH8D5ptg7PpJbcjV9RZQgfXd9rr2QZY8FgIBAIbL87ANi2bZpZc3k5EaWvb%2ByP7VR%2FERACD67VVUeorgd1Xad0Wy9o%2FdI0zfM8xrhlWbGwNzaY2F2x5lgV9LZFTzVFEDHf37gliBgK6TtyIKq1lerYYGJPZW4GLQOTLhOFIPl1JX71HUkt2tFy7Y9%2F8%2Fb4PG%2BvvkmZFgTln27%2FD4IfAwBxKCtMkQi%2FFAAAAABJRU5ErkJggg%3D%3D" alt="@idurar" height="28" /></a>
+</p>
 
-Open PRs sitting in [payload](https://github.com/payloadcms/payload), [next.js](https://github.com/vercel/next.js) and [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat). Hacktoberfest completed — reading unfamiliar code, finding the actual seam, sending a patch that didn't break anything downstream.
+| org | what merged |
+|---|---|
+| **[@strapi](https://github.com/strapi/strapi/pull/28995)** | scope content-api token revoke to content-api tokens |
+| **[@sanity-io](https://github.com/sanity-io/sanity/pull/17264)** | render collapsible chevrons at readable size |
+| **[@idurar](https://github.com/idurar/idurar-erp-crm/pull/1551)** | secure password reset tokens |
+
+Open PRs sitting in [payload](https://github.com/payloadcms/payload), [next.js](https://github.com/vercel/next.js) and [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat). Hacktoberfest completed.
 
 ---
 
@@ -56,12 +62,13 @@ Usually found somewhere between a Postman tab, an n8n canvas and an EC2 console 
 
 ---
 
-### contributions
+### activity
 
-<img src="https://ghchart.rshah.org/39d353/08Uzair" alt="08Uzair contribution graph" width="100%" />
+<img src="activity/2026.svg" alt="2026 activity" width="520" />
 
-<img src="https://github-readme-stats.vercel.app/api?username=08Uzair&show_icons=true&hide_border=true&theme=github_dark&hide_title=true" height="150" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=08Uzair&layout=compact&hide_border=true&theme=github_dark" height="150" />
+<details><summary><b>2025</b></summary><br/><img src="activity/2025.svg" alt="2025 activity" width="520" /></details>
+<details><summary><b>2024</b></summary><br/><img src="activity/2024.svg" alt="2024 activity" width="520" /></details>
+<details><summary><b>2023</b></summary><br/><img src="activity/2023.svg" alt="2023 activity" width="520" /></details>
 
 ---
 
