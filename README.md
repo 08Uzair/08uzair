@@ -30,15 +30,38 @@ Any API is an agent that hasn't shipped yet.
 
 ---
 
+### open source
+
+Merged into the tools I build with.
+
+| | org | what merged |
+|:---:|---|---|
+| <img src="https://github.com/strapi.png" width="22" /> | **[@strapi](https://github.com/strapi/strapi)** | [scope content-api token revoke to content-api tokens](https://github.com/strapi/strapi/pull/28995) |
+| <img src="https://github.com/sanity-io.png" width="22" /> | **[@sanity-io](https://github.com/sanity-io)** | [render collapsible chevrons at readable size](https://github.com/sanity-io/sanity/pull/17264) |
+| <img src="https://github.com/idurar.png" width="22" /> | **[@idurar](https://github.com/idurar)** | [secure password reset tokens](https://github.com/idurar/idurar-erp-crm/pull/1551) |
+
+Open PRs sitting in [payload](https://github.com/payloadcms/payload), [next.js](https://github.com/vercel/next.js) and [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat). Hacktoberfest completed — reading unfamiliar code, finding the actual seam, sending a patch that didn't break anything downstream.
+
+---
+
 ### stack
 
 JavaScript · Next.js · React · Redux · Zustand · Node · Express · Tailwind · shadcn/ui
 MongoDB · PostgreSQL · Supabase · Strapi · Sanity
 AWS (EC2 · S3 · Lambda · IAM · RDS · DynamoDB · Route53 · SNS · SQS) · Docker · MCP · n8n · GitHub Actions
 
-4th place at the MMCOE Pune hackathon. Hacktoberfest completed.
+4th place at the MMCOE Pune hackathon.
 
 Usually found somewhere between a Postman tab, an n8n canvas and an EC2 console at 1 AM.
+
+---
+
+### contributions
+
+<img src="https://ghchart.rshah.org/39d353/08Uzair" alt="08Uzair contribution graph" width="100%" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=08Uzair&show_icons=true&hide_border=true&theme=github_dark&hide_title=true" height="150" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=08Uzair&layout=compact&hide_border=true&theme=github_dark" height="150" />
 
 ---
 
