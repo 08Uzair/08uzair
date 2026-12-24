@@ -62,16 +62,6 @@ Usually found somewhere between a Postman tab, an n8n canvas and an EC2 console 
 
 ---
 
-### activity
-
-<img src="activity/2026.svg" alt="2026 activity" width="520" />
-
-<details><summary><b>2025</b></summary><br/><img src="activity/2025.svg" alt="2025 activity" width="520" /></details>
-<details><summary><b>2024</b></summary><br/><img src="activity/2024.svg" alt="2024 activity" width="520" /></details>
-<details><summary><b>2023</b></summary><br/><img src="activity/2023.svg" alt="2023 activity" width="520" /></details>
-
----
-
 ### links
 
 [portfolio](https://uzerqureshi.vercel.app/) · [linkedin](https://www.linkedin.com/in/uzairqureshi0803/) · [email](mailto:uzerqureshi26@gmail.com)
